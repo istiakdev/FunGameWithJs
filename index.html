@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Js Game</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body class="bg-gray-100 flex justify-center items-center h-screen">
+    <!-- First Screen Start  -->
+    <div class="bg-white w-100 h-80 text-center p-10" id="firstScreen">
+      <h1 class="text-3xl font-bold" id="firstTitle">Wanna Play game?</h1>
+
+      <input
+        type="text"
+        placeholder="Enter your name"
+        id="firstInput"
+        class="px-4 py-2 text-gray-500 border border-t-gray-400 rounded-full text-xl my-6"
+      />
+
+      <button
+        class="rounded-full px-8 py-2 font-bold mb-3 my-3 bg-violet-500 text-white"
+        id="firstBtn"
+      >
+        Start Game
+      </button>
+
+      <p
+        class="bg-red-500 px-10 py-2 text-center font-bold rounded-md text-white hidden"
+        id="firstError"
+      >
+        Name is Missing
+      </p>
+    </div>
+    <!-- First Screen End  -->
+
+    <!-- Second Screen Start  -->
+    <div class="bg-white w-100 h-80 text-center p-10 hidden" id="secondScreen">
+      <h1 class="text-3xl font-bold" id="secondTitle">Player - 1</h1>
+      <p class="font-semibold py-2">Guess a number</p>
+
+      <input
+        type="text"
+        placeholder="Give a number"
+        id="secondInput"
+        class="px-4 py-2 text-gray-500 border border-t-gray-400 rounded-full text-xl my-6"
+      />
+
+      <button
+        class="rounded-full px-8 py-2 font-bold mb-3 my-3 bg-violet-500 text-white"
+        id="secondBtn"
+      >
+        Let’s Play
+      </button>
+
+      <p
+        class="bg-red-500 px-10 py-2 text-center font-bold rounded-md text-white hidden"
+        id="secondError"
+      >
+        Please give a number
+      </p>
+    </div>
+    <!-- Second Screen End  -->
+
+    <!-- Third screen start -->
+
+    <div class="bg-white w-100 h-80 text-center p-10 hidden" id="thirdScreen">
+      <h1 class="text-3xl font-bold" id="thirdTitle">Player-2-Name?</h1>
+
+      <input
+        type="text"
+        placeholder="Enter your name"
+        id="thirdInput"
+        class="px-4 py-2 text-gray-500 border border-t-gray-400 rounded-full text-xl my-6"
+      />
+
+      <button
+        class="rounded-full px-8 py-2 font-bold mb-3 my-3 bg-violet-500 text-white"
+        id="thirdBtn"
+      >
+        Start Game
+      </button>
+
+      <p
+        class="bg-red-500 px-10 py-2 text-center font-bold rounded-md text-white hidden"
+        id="thirdError"
+      >
+        Name is Missing
+      </p>
+    </div>
+
+    <!-- Third screen end -->
+
+    <!-- Fourth Screen Start  -->
+    <div class="bg-white w-100 h-105 text-center p-10 hidden" id="fourthScreen">
+      <h1 class="text-3xl font-bold" id="fourthTitle">Player-2</h1>
+      <p class="py-3 font-bold">Chance-5</p>
+      <p class="py-3 font-bold">Guess the player 1 chosen number To win.</p>
+
+      <input
+        type="number"
+        placeholder="Guess the player 1  number"
+        id="fourthInput"
+        class="px-4 py-2 text-gray-500 border border-t-gray-400 rounded-full text-xl my-6"
+      />
+
+      <button
+        class="rounded-full px-8 py-2 font-bold mb-3 my-3 bg-violet-500 text-white disabled:bg-violet-400"
+        id="fourthBtn"
+      >
+        Guess
+      </button>
+
+      <p
+        class="bg-red-500 px-10 py-2 text-center font-bold rounded-md text-white hidden"
+        id="fourthError"
+      >
+        Please guess a number
+      </p>
+
+          <button
+        class="rounded-full px-8 py-2 font-bold mb-3 my-3 bg-red-600 text-white disabled:bg-violet-400 m-auto hidden"
+        id="sBtn"
+      >
+        Try Again
+      </button>
+    </div>
+
+    <div class="bg-white w-100 h-60 text-center p-10 hidden" id="resultPage">
+      <h1 class="text-4xl text-green-500 font-bold" id="resultText">
+        You Won the Game
+      </h1>
+      <button
+        class="rounded-full px-8 py-2 font-bold mb-3 my-3 bg-yellow-400 text-white disabled:bg-violet-400"
+        id="FifththBtn"
+      >
+        Play Again
+      </button>
+    </div>
+    <!-- Fourth Screen End  -->
+
+
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
